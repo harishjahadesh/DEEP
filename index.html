@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Marry Me?</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:white;
+    text-align:center;
+}
+.container{
+    background:rgba(255,255,255,0.12);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+    width:90%;
+    max-width:650px;
+}
+h1{
+    font-size:48px;
+}
+p{
+    font-size:22px;
+    line-height:1.6;
+}
+button{
+    padding:15px 35px;
+    font-size:22px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    margin:15px;
+}
+#yes{
+    background:#28a745;
+    color:white;
+}
+#no{
+    background:#dc3545;
+    color:white;
+    position:relative;
+}
+#message{
+    margin-top:30px;
+    font-size:30px;
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💍 Will You Marry Me? ❤️</h1>
+
+<p>
+From the day you came into my life, every moment has become more beautiful.
+You are my happiness, my best friend, and my forever.
+</p>
+
+<p>
+I don't want to imagine my future without you.
+Will you make me the happiest person in the world?
+</p>
+
+<button id="yes" onclick="yesClick()">💖 Yes</button>
+<button id="no">🙈 No</button>
+
+<div id="message">
+❤️ I Love You Forever ❤️<br><br>
+Thank You For Saying YES! 💍🥰
+</div>
+
+</div>
+
+<script>
+function yesClick(){
+    document.getElementById("message").style.display="block";
+}
+
+const noBtn=document.getElementById("no");
+
+noBtn.addEventListener("mouseover",function(){
+    noBtn.style.position="absolute";
+    noBtn.style.left=Math.random()*70+"%";
+    noBtn.style.top=Math.random()*70+"%";
+});
+</script>
+
+</body>
+</html>
